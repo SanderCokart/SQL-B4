@@ -8,6 +8,18 @@ School module on normalization (0NV → 3NV), originally spreadsheets:
 files); `Eindopdracht .xlsx` was renamed to `Eindopdracht.xlsx`
 (trailing-space typo).
 
+## What the assignment was
+
+Module B4 "Normaliseren" (reader: `B4 Docs normalisatie.pdf`,
+prerequisite B3): learn Codd's normalization — 0NV inventory, then
+1NV/2NV/3NV — with cardinalities (1:1, 1:n, N:M) and the three-level
+model. `Oefening 1` normalizes a vet/pets administration (raw sheet →
+Klanten/Huisdieren/Dieren/Afspraken/Procedures), `Oefening 2` an
+invoice (rekening/order_regel/klant/huisdier to 3NV), and the
+`Eindopdracht` normalizes an art-dealer administration
+(KLANT/KUNST/KUNSTENAAR/AANKOPEN_KUNST) — assessed via the submitted
+documentation and a final conversation.
+
 ## Stack after modernization
 
 - MySQL 8.0 via `docker-compose.yml` (project `B4`, service `mysql`,
