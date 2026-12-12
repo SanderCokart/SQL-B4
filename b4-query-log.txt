@@ -1,0 +1,37 @@
+B4 query log - 2026-12-12T17:43:50.2852781+01:00
+runner pwsh 7.7.1
+target: mysql container (project b4) db=b4
+
+=== queries.sql ===
+mysql: [Warning] Using a password on the command line interface can be insecure.
+huisdier_id	huisdier_naam	type	leeftijd	klant_naam
+246	ROVER	HOND	12	SAM KOK
+298	VLEKKIE	KAT	2	VERONICA RADIO
+341	MORRISSON	HOND	4	SAM KOK
+519	TWEEDY	VOGEL	2	VERONICA RADIO
+huisdier_naam	bezoek_datum	procedure_naam
+ROVER	2019-01-13	RABIES VACCINATIE
+ROVER	2019-03-27	ONDERZOEK en BEHANDELING WOND
+ROVER	2019-04-02	HARTWORM TEST
+VLEKKIE	2019-01-21	TETANUS VACCINATION
+VLEKKIE	2019-03-10	HARTWORM TEST
+MORRISSON	2018-01-23	RABIES VACCINATIE
+MORRISSON	2019-01-13	RABIES VACCINATIE
+TWEEDY	2019-04-30	JAARLIJKSE CONTROLE
+TWEEDY	2019-04-30	OGEN SCHOONMAKEN
+klant_naam	aantal_bezoeken
+SAM KOK	5
+VERONICA RADIO	4
+rekening_id	datum	procedure	huisdier_naam	prijs
+1	2020-06-05	iets	snuffie	50.00
+1	2020-06-05	iets	dude	25.00
+rekening_id	totaal
+1	75.00
+naam	huisdier_naam
+sander	dude
+sander	snuffie
+
+=== row counts ===
+mysql: [Warning] Using a password on the command line interface can be insecure.
+o1_klanten	o1_huisdieren	o1_afspraken	o2_order_regel	eind_klant
+2	4	9	2	0
